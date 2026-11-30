@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/riya-umesh-singh/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/riya-umesh-singh/DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/riya-umesh-singh/DSA/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/riya-umesh-singh/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/riya-umesh-singh/DSA/tree/master/0496-next-greater-element-i) |
 | [0946-validate-stack-sequences](https://github.com/riya-umesh-singh/DSA/tree/master/0946-validate-stack-sequences) |
 ## Stack
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/riya-umesh-singh/DSA/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/riya-umesh-singh/DSA/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/riya-umesh-singh/DSA/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/riya-umesh-singh/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/riya-umesh-singh/DSA/tree/master/0496-next-greater-element-i) |
 ## Two Pointers
 |  |
@@ -118,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/riya-umesh-singh/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/riya-umesh-singh/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/riya-umesh-singh/DSA/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/riya-umesh-singh/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -158,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/riya-umesh-singh/DSA/tree/master/0016-3sum-closest) |
 | [0268-missing-number](https://github.com/riya-umesh-singh/DSA/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/riya-umesh-singh/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Linked List
 |  |
 | ------- |
@@ -175,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/riya-umesh-singh/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/riya-umesh-singh/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/riya-umesh-singh/DSA/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/riya-umesh-singh/DSA/tree/master/0349-intersection-of-two-arrays) |
 ## Bit Manipulation
 |  |
 | ------- |
